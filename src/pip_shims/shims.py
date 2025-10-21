@@ -195,9 +195,6 @@ class _shims(object):
 
             def __call__(self, cls, *args, **kwargs):
                 return self.func(*args, **kwargs)
-
-        for method_name, fn in methods:
-            new_functions[method_name] = classmethod(BaseFunc(fn, method_name))
         if six.PY2:
             classname = classname.encode(sys.getdefaultencoding())
         type_ = type(classname, (cls,), new_functions)
