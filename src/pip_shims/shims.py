@@ -349,6 +349,7 @@ class _shims(object):
         return self.get_package_from_modules(search_order)
 
     def do_import(self, *args, **kwargs):
+        """TODO: Implement this function"""
         return self._import(*args, **kwargs)
 
     @contextmanager
