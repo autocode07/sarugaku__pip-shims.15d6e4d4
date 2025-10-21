@@ -352,6 +352,7 @@ class _shims(object):
         return self._import(*args, **kwargs)
 
     @contextmanager
+    @contextmanager
     def nullcontext(self, *args, **kwargs):
         try:
             yield
